@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(g++ -o march_calc march_calc.cpp -std=c++17)",
+      "Bash(where g++)",
+      "Bash(where cl:*)",
+      "Bash(where clang++)"
+    ]
+  }
+}
