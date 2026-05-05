@@ -1,0 +1,42 @@
+=== Otsinka efektyvnosti ===
+W*=100.000
+K_efn=65.000
+C_poz_ttp=40.000
+Wi=1.050
+Vysnovok=VNP vidpovidae vymogam
+
+=== Otsinka efektyvnosti ===
+W*=4.000
+K_efn=8.000
+C_poz_ttp=44.000
+Wi=13.000
+Vysnovok=VNP vidpovidae vymogam
+
+=== Otsinka efektyvnosti ===
+W*=1.000
+K_efn=2.000
+C_poz_ttp=3.000
+Wi=5.000
+Vysnovok=VNP vidpovidae vymogam
+
+=== Otsinka efektyvnosti ===
+W*=0.100
+K_efn=0.020
+C_poz_ttp=0.201
+Wi=2.210
+Vysnovok=VNP vidpovidae vymogam
+
+=== Otsinka efektyvnosti ===
+W*=1.000
+K_efn=2.000
+C_poz_ttp=3.000
+Wi=5.000
+Vysnovok=VNP vidpovidae vymogam
+
+=== Otsinka efektyvnosti ===
+W*=100.000
+K_efn=2.000
+C_poz_ttp=3.000
+Wi=0.050
+Vysnovok=Potribne udoskonalennia
+
